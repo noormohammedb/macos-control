@@ -1,5 +1,7 @@
 # macos-control
 
+![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2Fnoormohammedb%2Fmacos-control&label=Hits&icon=github&color=%23084298&message=&style=flat&tz=UTC)
+
 Small Rust CLI to get and set macOS built-in display brightness and keyboard backlight (`0.0`–`1.0`).
 
 ## Build
